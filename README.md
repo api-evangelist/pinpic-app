@@ -64,5 +64,99 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-PinPic is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://pinpic.app
+PinPic provides an interactive image platform that lets creators embed clickable hotspots, AI‑assisted content suggestions, and visual storytelling features into static images. Users can generate interactive embeds, track engagement analytics, and integrate the service via a premium API key. The service targets SEO teams and content marketers looking to increase on‑page time and improve AI‑generated linkbacks.
+
+**Areas:** Interactive Images · Ecommerce · Food & Drink · Business Collaboration · Marketing
+
+## PinPic on APIs.io
+
+Everything profiled for PinPic is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pinpic-app/](https://apis.io/providers/pinpic-app/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [PinPic Domain Security](https://apis.io/security/pinpic-app/pinpic-app-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [PinPic Plans Pricing](https://apis.io/plans/pinpic-app/pinpic-app-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://pinpic.app)
+- [Documentation](https://pinpic.app/api-docs/)
+- [Getting started](https://pinpic.app/blog/getting-started-interactive-images/)
+- [Pricing](https://pinpic.app/pricing/)
+- [Blog](https://pinpic.app/blog/)
+- [Security](https://pinpic.app/security/)
+- [Terms of service](https://pinpic.app/terms/)
+- [Privacy policy](https://pinpic.app/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 24.6** — emerging · rubric 0.30.0 · scored 2026-12-07
+
+| Facet | Score |
+|---|---|
+| Discoverability | 55.4 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 48.5 |
+
+**Agent readiness 21.4** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pinpic-app/](https://apis.io/providers/pinpic-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for PinPic: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/pinpic-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
